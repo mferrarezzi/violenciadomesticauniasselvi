@@ -83,11 +83,24 @@ O site foi desenvolvido em ambiente local e não possui endereço público. Para
 
 ## Fontes de informação
 
-- Lei nº 11.340/2006 – Lei Maria da Penha
-- Lei nº 8.069/1990 – Estatuto da Criança e do Adolescente
-- Ligue 180 – Ministério das Mulheres
-- Disque 100 – Ministério dos Direitos Humanos e da Cidadania
-- MPDFT – Violência doméstica e familiar contra a mulher
+Todas as fontes foram acessadas em 25/11/2026.
+
+**Legislação**
+
+- [Lei nº 8.069/1990 – Estatuto da Criança e do Adolescente](https://www.planalto.gov.br/ccivil_03/leis/l8069.htm)
+- [Lei nº 10.741/2003 – Estatuto da Pessoa Idosa](https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741.htm)
+- [Lei nº 11.340/2006 – Lei Maria da Penha](https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm)
+
+**Canais de atendimento e órgãos públicos**
+
+- [Ligue 180 – Central de Atendimento à Mulher (Ministério das Mulheres)](https://www.gov.br/mulheres/pt-br/ligue180)
+- [Disque 100 (Ministério dos Direitos Humanos e da Cidadania)](https://www.gov.br/mdh/pt-br/acesso-a-informacao/disque-100/disque-100)
+- [Violência doméstica e familiar contra a mulher (MPDFT)](https://www.mpdft.mp.br/portal/index.php/comunicacao-menu/15860-violencia-domestica-e-familiar-contra-a-mulher)
+
+**Dados estatísticos (seção "A violência em números")**
+
+- [Anuário Brasileiro de Segurança Pública 2026, 20ª edição (Fórum Brasileiro de Segurança Pública)](https://forumseguranca.org.br/wp-content/uploads/2026/07/anuario-2026.pdf)
+- [Junho Violeta debate tecnologias e ancestralidade para o enfrentamento das violências contra a população idosa (Ministério dos Direitos Humanos e da Cidadania, 08/06/2026)](https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/junho/junho-violeta-debate-tecnologias-e-ancestralidade-para-o-enfrentamento-das-violencias-contra-a-populacao-idosa)
 
 ## Aviso
 
