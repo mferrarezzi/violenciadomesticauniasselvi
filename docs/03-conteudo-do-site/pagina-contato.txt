@@ -1,0 +1,18 @@
+titulo: Entre em contato
+texto: Este site tem caráter informativo e educativo, é parte de um projeto de extensão e não substitui atendimento profissional!
+
+titulo: Nome 
+texto: Digite seu nome.
+
+titulo: Telefone:
+texto: Digite seu telefone
+botão: possui whatsapp?
+
+titulo: Email
+texto: Digite seu email.
+
+titulo: Mensagem
+texto: Digite sua mensagem.
+
+
+botão: enviar

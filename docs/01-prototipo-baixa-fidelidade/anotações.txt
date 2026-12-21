@@ -1,0 +1,24 @@
+Anotações da Prototipação de Baixa Fidelidade
+
+Objetivo:
+Organizar a estrutura inicial do site sobre violência doméstica, definindo as principais páginas, menus, conteúdos e fluxo de navegação.
+
+Páginas planejadas:
+Página inicial
+Página de ajuda
+Página de contato
+
+Elementos considerados:
+Menu de navegação
+Títulos e textos
+Botões de acesso rápido
+Informações de contato
+
+Decisões tomadas:
+O menu foi organizado de forma simples, com três páginas, para facilitar a navegação.
+Foi criada uma página específica para orientações, tipos de violência, sinais de alerta, denúncia e rede de apoio.
+Foi definido um espaço para informações de contato, com aviso de que não é um canal de emergência.
+Os canais de emergência (190, 180 e 100) foram colocados em destaque.
+
+Observações:
+O protótipo foi elaborado de forma simples, sem foco no visual final, para validar a estrutura e a organização das informações.

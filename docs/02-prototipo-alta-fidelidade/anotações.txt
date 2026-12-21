@@ -1,0 +1,33 @@
+Anotações da Prototipação de Alta Fidelidade
+
+Objetivo:
+Desenvolver uma versão mais próxima do site final, com cores, tipografia, botões, menus e organização visual dos conteúdos.
+
+Elementos aplicados:
+- Cores e identidade visual
+- Tipografia
+- Ícones
+- Botões
+- Botão "Sair"
+- Menu de navegação
+- Páginas do site
+- Espaços para textos e informações
+
+Páginas desenvolvidas:
+- Página inicial
+- Página de ajuda
+- Página de contato
+
+Versões desenvolvidas:
+- Primeira versão: fundo branco, cabeçalho e rodapé pretos, texto em preto suave e vermelho para o botão "Sair", alertas e números de emergência.
+- Segunda versão: paleta modificada para o lilás e tons mais acolhedores, mantendo a estrutura, os textos e a organização das páginas.
+
+Ajustes realizados:
+- Mudança da paleta de cores, do preto para o lilás e tons acolhedores
+- Organização dos menus
+- Melhoria na legibilidade e no contraste dos textos
+- Organização das informações por seções
+- Manutenção do botão "Sair" visível em todas as páginas
+
+Validação:
+O protótipo foi apresentado presencialmente à profissional do CRAS para análise da estrutura, dos conteúdos e da navegação. Após a apresentação, a paleta de cores foi alterada, originando a segunda versão, sem mudanças na estrutura das páginas.
